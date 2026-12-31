@@ -121,7 +121,11 @@
 a:link,
 a:visited {
     color: rgba(255, 168, 168, 0.9);
-    text-decoration: none;
+    /* Underline so links don't rely on color alone (WCAG 1.4.1) */
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+    text-decoration-skip-ink: auto;
 }
 a:hover {
   color: rgba(255, 120, 120, 0.9);
